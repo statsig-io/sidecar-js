@@ -27,8 +27,6 @@
   },
   "dependencies": {
     "@statsig/js-client": "^3.0.0",
-    "@statsig/web-analytics": "^3.0.0",
-    "install": "^0.13.0",
-    "npm": "^10.8.0"
+    "@statsig/web-analytics": "^3.0.0"
   }
 }
